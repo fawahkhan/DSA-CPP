@@ -1,7 +1,7 @@
 # 📘 DSA with C++ – My Daily Learning Journey
 
 This repository is my personal space to document my journey of learning **Data Structures and Algorithms (DSA)** in **C++**.  
-I’ve started this from **10 August 2025**, with the intention of building **strong problem-solving skills** through consistent practice.
+I’ve started this with the intention of building **strong problem-solving skills** through consistent practice.
 
 I believe that growth in DSA requires time, patience, and steady effort. This repository is not about speed or instant mastery, but about **learning step by step**, embracing mistakes, improving, and staying consistent.
 
